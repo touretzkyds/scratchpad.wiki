@@ -1,6 +1,7 @@
 ### The Nature of Sound
 * YouTube videos on how sound waves work: rapidly varying air pressure.
-* https://www.youtube.com/watch?v=sAbwVqQAYrk
+* Frequency and amplitude: https://www.youtube.com/watch?v=sAbwVqQAYrk
+* Harmonics: https://www.youtube.com/watch?v=znbfY-tXROk
 
 ### Digital Encoding of Sound
 * Sampling the waveform; Nyquist sampling theorem
@@ -10,6 +11,8 @@
 
 ### Articulatory Gestures
 * Place of articulation: https://www.youtube.com/watch?v=49R49e-04xU
+* Articulation of vowels: https://www.youtube.com/watch?v=znbfY-tXROk
+* Vocal tract: https://www.youtube.com/watch?v=xAh9TgApqAU
 
 ### Speech Recognition Demo
 * Speech recognition in Chrome: https://github.com/touretzkyds/ai4k12/wiki/Demo%3A-Speech-Recognition-in-Chrome

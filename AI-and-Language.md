@@ -1,5 +1,6 @@
 ### The Nature of Sound
-* YouTube video on how sound waves work: rapidly varying air pressure.
+* YouTube videos on how sound waves work: rapidly varying air pressure.
+* https://www.youtube.com/watch?v=sAbwVqQAYrk
 
 ### Digital Encoding of Sound
 * Sampling the waveform; Nyquist sampling theorem

@@ -17,6 +17,9 @@
 ### Speech Recognition Demo
 * Speech recognition in Chrome: https://github.com/touretzkyds/ai4k12/wiki/Demo%3A-Speech-Recognition-in-Chrome
 
+### Speech Interaction Lesson
+* Funniest robot challenge using Calypso
+
 ### Berkeley Neural Parser Demo
 * Berkeley Neural Parser: https://parser.kitaev.io/
 
